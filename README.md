@@ -357,3 +357,8 @@ Once you have completed both deliverables above, you will need to submit the lin
 
 ### Deliverable 2 - Reflection on relational and non-relational database schemas
 
+What I found interesting about this lab was deciding which object belongs at the top of the document. In the relational schema, ARTIST and ALBUM are separate tables linked by an artist ID. I can start with the Beatles and find their albums, or I can start with Revolver and find the artist. Regradless, this JSON format feels very familar to me. It's what underlies my TypeScript domain objects. If I were building a page for the Beatles, the document is already in a format I might return from a REST API.
+
+To the point on business requirements, I might make a different choice if I were building an album credits page. Take a compilation album, for example. I’d start with the album and give it an array of credited artists. If I were cataloging my own records, I’d start with the physical copy. I might own two copies of Revolver, pay a different price for each, and have one in better condition than the other. The title and artist are the same, but the price and condition belong to the specific copy I own.
+
+An example of a tradeoff is when I want a list of all rock albums sorted by release year. In the relational schema, I can filter and sort the ALBUM table directly. With the MongoDB design from this lab, I’d need to pull the albums out of the artist documents so I could filter and sort them as one list. I’d use this document model for an application where people usually start with an artist and browse their albums. For a catalog where people explore artists and albums independently, I’d prefer the relational schema.
