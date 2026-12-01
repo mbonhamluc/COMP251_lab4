@@ -84,3 +84,276 @@ Once you have completed both deliverables above, you will need to submit the lin
 - [Introduction to JSON Workshop slide deck](https://instructorc.github.io/site/slides/presentation/api.html)
 - [JSON Schema Examples Tutorial](https://www.mongodb.com/basics/json-schema-examples)
 
+## Completed Work
+
+### Deliverable 1 - Data Definition Language
+
+```json
+{
+	"artistID": 1,
+	"artistName": "Marvin Gaye",
+	"album": [
+    {
+			"albumID": 1,
+			"album_name": "What's Going On",
+			"album_release_year": 1971,
+			"album_genre": "soul"
+		}
+	]
+}
+```
+
+```json
+{
+	"artistID": 2,
+	"artistName": "The Beach Boys",
+	"album": [
+    {
+			"albumID": 2,
+			"album_name": "Pet Sounds",
+			"album_release_year": 1966,
+			"album_genre": "pop"
+		}
+	]
+}
+```
+
+```json
+{
+	"artistID": 3,
+	"artistName": "Joni Mitchell",
+	"album": [
+    {
+			"albumID": 3,
+			"album_name": "Blue",
+			"album_release_year": 1971,
+			"album_genre": "folk"
+		}
+	]
+}
+```
+
+```json
+{
+	"artistID": 4,
+	"artistName": "Stevie Wonder",
+	"album": [
+    {
+			"albumID": 4,
+			"album_name": "Songs in the Key of Life",
+			"album_release_year": 1976,
+			"album_genre": "funk"
+		}
+	]
+}
+```
+
+```json
+{
+	"artistID": 5,
+	"artistName": "The Beatles",
+	"album": [
+    {
+			"albumID": 5,
+			"album_name": "Abbey Road",
+			"album_release_year": 1969,
+			"album_genre": "rock"
+		},
+		{
+			"albumID": 11,
+			"album_name": "Revolver",
+			"album_release_year": 1966,
+			"album_genre": "rock"
+		}
+	]
+}
+```
+
+```json
+{
+	"artistID": 6,
+	"artistName": "Nirvana",
+	"album": [
+    {
+			"albumID": 6,
+			"album_name": "Nevermind",
+			"album_release_year": 1991,
+			"album_genre": "rock"
+		}
+	]
+}
+```
+
+```json
+{
+	"artistID": 7,
+	"artistName": "Fleetwood Mac",
+	"album": [
+    {
+			"albumID": 7,
+			"album_name": "Rumours",
+			"album_release_year": 1977,
+			"album_genre": "rock"
+		}
+	]
+}
+```
+
+```json
+{
+	"artistID": 8,
+	"artistName": "Prince and the Revolution",
+	"album": [
+    {
+			"albumID": 8,
+			"album_name": "Purple Rain",
+			"album_release_year": 1984,
+			"album_genre": "funk"
+		}
+	]
+}
+```
+
+```json
+{
+	"artistID": 9,
+	"artistName": "Bob Dylan",
+	"album": [
+    {
+			"albumID": 9,
+			"album_name": "Blood on the Tracks",
+			"album_release_year": 1975,
+			"album_genre": "rock"
+		},
+		{
+			"albumID": 18,
+			"album_name": "Highway 61 Revisited",
+			"album_release_year": 1965,
+			"album_genre": "rock"
+		}
+	]
+}
+```
+
+```json
+{
+	"artistID": 10,
+	"artistName": "Lauryn Hill",
+	"album": [
+    {
+			"albumID": 10,
+			"album_name": "The Miseducation of Lauryn Hill",
+			"album_release_year": 1998,
+			"album_genre": "r&b"
+		}
+	]
+}
+```
+
+```json
+{
+	"artistID": 11,
+	"artistName": "Michael Jackson",
+	"album": [
+    {
+			"albumID": 12,
+			"album_name": "Thriller",
+			"album_release_year": 1982,
+			"album_genre": "pop"
+		}
+	]
+}
+```
+
+```json
+{
+	"artistID": 12,
+	"artistName": "Aretha Franklin",
+	"album": [
+    {
+			"albumID": 13,
+			"album_name": "I Never Loved a Man the Way I Love You",
+			"album_release_year": 1967,
+			"album_genre": "soul"
+		}
+	]
+}
+```
+
+```json
+{
+	"artistID": 13,
+	"artistName": "The Rolling Stones",
+	"album": [
+    {
+			"albumID": 14,
+			"album_name": "Exile on Main Street",
+			"album_release_year": 1972,
+			"album_genre": "rock"
+		}
+	]
+}
+```
+
+```json
+{
+	"artistID": 14,
+	"artistName": "Public Enemy",
+	"album": [
+    {
+			"albumID": 15,
+			"album_name": "It Takes a Nation of Millions to Hold Us Back",
+			"album_release_year": 1988,
+			"album_genre": "rap"
+		}
+	]
+}
+```
+
+```json
+{
+	"artistID": 15,
+	"artistName": "The Clash",
+	"album": [
+    {
+			"albumID": 16,
+			"album_name": "London Calling",
+			"album_release_year": 1979,
+			"album_genre": "rock"
+		}
+	]
+}
+```
+
+```json
+{
+	"artistID": 16,
+	"artistName": "Kanye West",
+	"album": [
+    {
+			"albumID": 17,
+			"album_name": "My Beautiful Dark Twisted Fantasy",
+			"album_release_year": 2010,
+			"album_genre": "rap"
+		}
+	]
+}
+```
+
+```json
+{
+	"artistID": 17,
+	"artistName": "Kendrick Lamar",
+	"album": [
+    {
+			"albumID": 19,
+			"album_name": "To Pimp a Butterfly",
+			"album_release_year": 2015,
+			"album_genre": "rap"
+		}
+	]
+}
+```
+
+### Deliverable 2 - Reflection on relational and non-relational database schemas
+
